@@ -1,0 +1,32 @@
+{
+  "name": "git-workbench-dev",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Build workspace for the git-workbench ZCode plugin. Not shipped to users.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "npm run test:server && npm run test:panel && npm run test:manifest",
+    "test:server": "node test/smoke.mjs",
+    "test:panel": "node test/panel.mjs",
+    "test:manifest": "node test/validate.mjs"
+  },
+  "devDependencies": {
+    "@git-diff-view/core": "^0.1.8",
+    "@git-diff-view/react": "^0.1.8",
+    "@modelcontextprotocol/ext-apps": "^2.0.4",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@types/node": "^24.10.0",
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
+    "esbuild": "^0.25.12",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "~5.9.3",
+    "zod": "^4.1.12"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

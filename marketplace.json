@@ -1,0 +1,19 @@
+{
+  "name": "dev-zcode-plugins-7a6be1a1",
+  "plugins": [
+    {
+      "name": "git-workbench",
+      "source": "./git-workbench",
+      "version": "0.1.0",
+      "description": "A Git tab for the ZCode workbench: changed-file tree, side-by-side diffs, and commit history for the current workspace.",
+      "displayName": "Git 工作台",
+      "displayName_i18n": {
+        "zh-CN": "Git 工作台"
+      },
+      "description_i18n": {
+        "zh-CN": "当前工作区的改动树、并排差异对比与提交历史。"
+      },
+      "category": "developer-tools"
+    }
+  ]
+}

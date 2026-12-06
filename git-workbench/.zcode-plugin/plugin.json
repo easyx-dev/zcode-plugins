@@ -1,0 +1,42 @@
+{
+  "name": "git-workbench",
+  "version": "0.1.0",
+  "description": "A Git tab for the ZCode workbench: changed-file tree, side-by-side diffs, and commit history for the current workspace.",
+  "description_i18n": {
+    "en": "A Git tab for the ZCode workbench: changed-file tree, side-by-side diffs, and commit history for the current workspace.",
+    "zh-CN": "ZCode 工作台的 Git 标签页：当前工作区的改动树、并排差异对比与提交历史，只读。"
+  },
+  "author": {
+    "name": "lyy"
+  },
+  "skills": "skills",
+  "mcpServers": {
+    "git": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "${ZCODE_PLUGIN_ROOT}/dist/server.mjs"
+      ],
+      "cwd": "${ZCODE_PROJECT_DIR}",
+      "env": {
+        "ZCODE_PROJECT_DIR": "${ZCODE_PROJECT_DIR}"
+      },
+      "isolation": "workspace"
+    }
+  },
+  "ui": {
+    "surfaces": [
+      {
+        "id": "git",
+        "title": {
+          "zh-CN": "Git",
+          "en-US": "Git"
+        },
+        "icon": "git-branch",
+        "server": "git",
+        "resourceUri": "ui://git-workbench/panel.html",
+        "availability": "session"
+      }
+    ]
+  }
+}
